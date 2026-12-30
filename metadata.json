@@ -1,0 +1,6 @@
+{
+  "name": "Lidar Atelier",
+  "description": "GPU-accelerated 3D point cloud studio with raycasted impostor shaders, dual-cloud morphing, spatial sorting, audio-reactive FFT textures, post-processing, and spline camera rigs.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
